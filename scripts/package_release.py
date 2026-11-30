@@ -49,7 +49,7 @@ def package(root,output):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--output',type=Path,default=ROOT/'dist'/'foreign-trade-system-docs-0.1.0.zip')
+    parser.add_argument('--output',type=Path,default=ROOT/'dist'/'foreign-trade-system-docs-0.2.0.zip')
     args=parser.parse_args()
     import json
     print(json.dumps(package(ROOT,args.output),indent=2))

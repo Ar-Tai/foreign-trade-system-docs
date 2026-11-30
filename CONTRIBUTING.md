@@ -20,4 +20,6 @@ python -m unittest discover -s tests -v
 
 ## 来源与状态
 
+研究来源维护于 `data/research/sources.json`，岗位SOP维护于 `data/operating-sops.json`；对应可阅读资料由生成脚本维护，不只修改生成页。贸易数据快照须保留原始响应、口径、请求与缺失状态；遇到限流停止，不编造缺失值。显式采集工具不在CI中自动联网运行。
+
 新事实保留官方来源和核对日期，假设与设计目标明确标注。用例在没有执行证据前维持 designed；文档维护不能把业务测试状态批量改成 passed。对外发布与许可证选择由仓库所有者决定。

@@ -1,0 +1,186 @@
+{
+  "version": "0.2.0",
+  "source_id": "SRC03",
+  "observed_date": "2026-11-30",
+  "currency": "USD",
+  "frequency": "annual",
+  "flow": "imports",
+  "classification": "H6",
+  "expected_rows": 216,
+  "reporters": {
+    "842": "美国",
+    "826": "英国",
+    "276": "德国",
+    "250": "法国",
+    "392": "日本",
+    "36": "澳大利亚"
+  },
+  "chapters": {
+    "39": "塑料及其制品",
+    "61": "针织或钩编服装及衣着附件",
+    "62": "非针织非钩编服装及衣着附件",
+    "84": "机械器具及相关设备",
+    "85": "电机电气设备及相关设备",
+    "94": "家具及相关制品等"
+  },
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "requests": [
+    {
+      "id": "CT-842-2023",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=842&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 842,
+      "year": 2023,
+      "status": "rate_limited",
+      "error_type": "HTTP429",
+      "retry_after": "1",
+      "record_count": 0
+    },
+    {
+      "id": "CT-842-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=842&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 842,
+      "year": 2024,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-842-2025",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=842&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 842,
+      "year": 2025,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-826-2023",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=826&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 826,
+      "year": 2023,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-826-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=826&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 826,
+      "year": 2024,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-826-2025",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=826&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 826,
+      "year": 2025,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-276-2023",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=276&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 276,
+      "year": 2023,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-276-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=276&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 276,
+      "year": 2024,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-276-2025",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=276&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 276,
+      "year": 2025,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-250-2023",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=250&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 250,
+      "year": 2023,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-250-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=250&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 250,
+      "year": 2024,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-250-2025",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=250&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 250,
+      "year": 2025,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-392-2023",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=392&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 392,
+      "year": 2023,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-392-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=392&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 392,
+      "year": 2024,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-392-2025",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 392,
+      "year": 2025,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-36-2023",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=36&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 36,
+      "year": 2023,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-36-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=36&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 36,
+      "year": 2024,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    },
+    {
+      "id": "CT-36-2025",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=36&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 36,
+      "year": 2025,
+      "status": "not_attempted_rate_limit",
+      "record_count": 0
+    }
+  ],
+  "rows": [],
+  "limitations": [
+    "HS2 aggregate statistics, not SKU sales or prices",
+    "World totals include China; do not add partner 0 and 156",
+    "Missing is not zero; preserve source estimation/aggregation flags",
+    "Statistical values follow reporter conventions and may be revised"
+  ]
+}

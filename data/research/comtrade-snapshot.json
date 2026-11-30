@@ -1,0 +1,188 @@
+{
+  "version": "0.2.0",
+  "source_id": "SRC03",
+  "observed_date": "2026-11-30",
+  "currency": "USD",
+  "frequency": "annual",
+  "flow": "imports",
+  "classification": "H6",
+  "chapters": {
+    "39": "塑料及其制品",
+    "61": "针织或钩编服装及衣着附件",
+    "62": "非针织非钩编服装及衣着附件",
+    "84": "机械器具及相关设备",
+    "85": "电机电气设备及相关设备",
+    "94": "家具及相关制品等"
+  },
+  "planned_rows": 216,
+  "available_rows": 12,
+  "missing_rows": 204,
+  "coverage_status": "partial",
+  "expansion_log": "comtrade-verified-2023-2025.json",
+  "requests": [
+    {
+      "id": "CT-842-2024",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=842&cmdCode=39,61,62,84,85,94&flowCode=M&partnerCode=0,156&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "reporter_code": 842,
+      "year": 2024,
+      "record_count": 12,
+      "missing_keys": [],
+      "raw_path": "pilot-raw/CT-842-2024.json",
+      "sha256": "28fbbce04c9380b4985d408748cdc9f4c7cdebe21d19d8d77734567c9480df69",
+      "status": "complete_for_this_request",
+      "captured_on": "2026-11-30"
+    }
+  ],
+  "rows": [
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "39",
+      "partner_code": 0,
+      "trade_value_usd": "78233930314.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "39",
+      "partner_code": 156,
+      "trade_value_usd": "21525338487.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "61",
+      "partner_code": 0,
+      "trade_value_usd": "47374918519.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "61",
+      "partner_code": 156,
+      "trade_value_usd": "10634348302.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "62",
+      "partner_code": 0,
+      "trade_value_usd": "36334604985.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "62",
+      "partner_code": 156,
+      "trade_value_usd": "7759566838.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "84",
+      "partner_code": 0,
+      "trade_value_usd": "531154956946.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "84",
+      "partner_code": 156,
+      "trade_value_usd": "85129763877.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "85",
+      "partner_code": 0,
+      "trade_value_usd": "485884987391.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "85",
+      "partner_code": 156,
+      "trade_value_usd": "127057532501.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "94",
+      "partner_code": 0,
+      "trade_value_usd": "72635503034.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    },
+    {
+      "reporter_code": 842,
+      "reporter_name": "美国",
+      "year": 2024,
+      "hs_chapter": "94",
+      "partner_code": 156,
+      "trade_value_usd": "20935586566.0",
+      "classification": "H6",
+      "is_reported": false,
+      "is_aggregate": true,
+      "source_request_id": "CT-842-2024"
+    }
+  ],
+  "limitations": [
+    "Only the US 2024 pilot is available. Expansion received HTTP 429 and stopped.",
+    "HS2 chapters are not SKU categories. Do not sum China and world totals.",
+    "The API reports these as aggregate rows; preserve isReported=false and isAggregate=true.",
+    "Missing countries and years are not zero. No growth ranking is computed from one year."
+  ]
+}

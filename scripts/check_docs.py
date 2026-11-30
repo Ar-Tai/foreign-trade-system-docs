@@ -185,7 +185,10 @@ def validate_all(root=ROOT):
         for line in manifest.read_text(encoding='utf-8').splitlines():
             digest,path=line.split('  ',1)
             assert hashlib.sha256((root/path).read_bytes()).hexdigest()==digest, f'manifest mismatch: {path}'
-    return {'status':'passed','scope':'documentation_only_not_application_acceptance','files_checked':len(allfiles),'markdown_files':sum(p.suffix=='.md' for p in allfiles),'internal_links_checked':link_count,'catalog':counts,'modules':18,'requirements':trace_count,'business_acceptance_tests':{'count':trace_count,'status':'designed_not_executed'},'openapi_operations':len(operations),'json_schemas':len(schemas),'api_request_examples_validated':len(examples),'state_machines':len(machines),'demo_arithmetic':demo_result,'github_remote_ci':'not_checked_by_local_validator' if workflow_enabled else 'not_enabled_reference_only','external_services':'not_connected','secret_scan':'limited_patterns_not_a_guarantee'}
+    result = {'status':'passed','scope':'documentation_only_not_application_acceptance','files_checked':len(allfiles),'markdown_files':sum(p.suffix=='.md' for p in allfiles),'internal_links_checked':link_count,'catalog':counts,'modules':18,'requirements':trace_count,'business_acceptance_tests':{'count':trace_count,'status':'designed_not_executed'},'openapi_operations':len(operations),'json_schemas':len(schemas),'api_request_examples_validated':len(examples),'state_machines':len(machines),'demo_arithmetic':demo_result,'github_remote_ci':'not_checked_by_local_validator' if workflow_enabled else 'not_enabled_reference_only','external_services':'not_connected','secret_scan':'limited_patterns_not_a_guarantee'}
+    from scripts.research_tools import validate_research
+    result['research'] = validate_research(root)
+    return result
 
 def main():
     parser=argparse.ArgumentParser()

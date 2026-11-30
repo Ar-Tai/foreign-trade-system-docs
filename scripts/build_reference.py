@@ -2,9 +2,12 @@
 from __future__ import annotations
 import argparse
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0,str(ROOT))
 
 def generate(root=ROOT):
     modules=json.loads((root/'data/module-specs.json').read_text(encoding='utf-8'))
@@ -57,6 +60,8 @@ def generate(root=ROOT):
             coverage.append(f"| {method.upper()} | `{path}` | `{op['operationId']}` | {op['summary']} |")
     coverage += ['', '## 尚需扩展','', '供应商及采购管理、生产节点、检验完整生命周期、收货调拨盘点、报价拒绝撤回、订单补充协议、退货退款、应付付款、报表、权限管理和完整门户接口均不包含在本核心契约中。上传申请也不等于完整附件服务；后续完成上传、扫描和授权下载需要补齐。','']
     outputs['api/coverage.md']='\n'.join(coverage)
+    from scripts.build_research import generate_research
+    outputs.update(generate_research(root))
     return outputs
 
 def main():

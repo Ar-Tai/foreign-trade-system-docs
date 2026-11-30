@@ -1,0 +1,1027 @@
+{
+  "version": "0.2.0",
+  "note": "企业执行流程设计，不代表官方逐字规定或已运行结果。",
+  "sops": [
+    {
+      "id": "SOP01",
+      "title": "市场立项",
+      "slug": "market",
+      "owner": "经营负责人",
+      "guide": "market-research.md",
+      "inputs": [
+        "产品用途与规格",
+        "目标客群及市场",
+        "试点资金上限"
+      ],
+      "outputs": [
+        "市场研究包",
+        "试销或暂停决定"
+      ],
+      "source_ids": [
+        "SRC01",
+        "SRC02",
+        "SRC03"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "冻结研究范围与统计期间，明确用途和可服务细分",
+          "evidence": "批准的研究任务"
+        },
+        {
+          "sequence": 2,
+          "action": "查询官方统计，保存币种、年份、分类和来源",
+          "evidence": "数据快照及来源登记"
+        },
+        {
+          "sequence": 3,
+          "action": "记录缺失、修订和口径差异，不以0补空",
+          "evidence": "数据质量清单"
+        },
+        {
+          "sequence": 4,
+          "action": "验证归类、准入、竞争和供应能力，先执行否决项",
+          "evidence": "可行性与缺口表"
+        },
+        {
+          "sequence": 5,
+          "action": "计算评分并对价格、汇率和物流作压力测试",
+          "evidence": "有假设的评分与核算表"
+        },
+        {
+          "sequence": 6,
+          "action": "批准试销规模、退出条件、责任人和复盘时间",
+          "evidence": "立项审批和试销计划"
+        }
+      ],
+      "release_gate": "关键合规或现金问题未解决时不得立项",
+      "exception_handling": "数据限流则缩小事实范围；不能编造其他国家数据",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP02",
+      "title": "SKU与准入建档",
+      "slug": "sku-compliance",
+      "owner": "产品与合规负责人",
+      "guide": "category-research.md",
+      "inputs": [
+        "产品技术资料",
+        "生产商信息",
+        "目标市场"
+      ],
+      "outputs": [
+        "已复核SKU版本",
+        "合规缺口与放行状态"
+      ],
+      "source_ids": [
+        "SRC04",
+        "SRC08",
+        "SRC09"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "确认用途、人群、材料及电气化学等属性",
+          "evidence": "商品事实资料表"
+        },
+        {
+          "sequence": 2,
+          "action": "建立SKU和图纸BOM包装版本",
+          "evidence": "主数据版本记录"
+        },
+        {
+          "sequence": 3,
+          "action": "按目的国核对归类与监管适用性",
+          "evidence": "税号和规则依据"
+        },
+        {
+          "sequence": 4,
+          "action": "核验报告覆盖型号、声明、标签及责任主体",
+          "evidence": "合规证据清单"
+        },
+        {
+          "sequence": 5,
+          "action": "对缺口设置暂停状态和补齐责任人",
+          "evidence": "整改任务与截止日"
+        },
+        {
+          "sequence": 6,
+          "action": "双人复核后批准销售范围，配置变更再审条件",
+          "evidence": "范围限定的批准记录"
+        }
+      ],
+      "release_gate": "缺报告不能标为已合规，过期或变更后重新评估",
+      "exception_handling": "型号不匹配时补测或专业评估，不拼接证书",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP03",
+      "title": "客户建档与信用",
+      "slug": "customer",
+      "owner": "销售与财务",
+      "guide": "customer-development.md",
+      "inputs": [
+        "企业来源",
+        "联系方式取得依据",
+        "交易角色"
+      ],
+      "outputs": [
+        "客户主体档案",
+        "信用及联系权限"
+      ],
+      "source_ids": [
+        "SRC18",
+        "SRC21",
+        "SRC22"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "记录来源和业务匹配，不收集无必要私人资料",
+          "evidence": "合法来源及匹配理由"
+        },
+        {
+          "sequence": 2,
+          "action": "核对法人、域名、地址和采购角色",
+          "evidence": "主体核实记录"
+        },
+        {
+          "sequence": 3,
+          "action": "区分签约方、付款方、收货人和最终用户",
+          "evidence": "交易方角色关系"
+        },
+        {
+          "sequence": 4,
+          "action": "开展适用筛查并复核疑似命中",
+          "evidence": "有日期的筛查处置"
+        },
+        {
+          "sequence": 5,
+          "action": "财务评估额度、账期和付款方式",
+          "evidence": "信用审批"
+        },
+        {
+          "sequence": 6,
+          "action": "设置跟进责任人、拒收和定期复核规则",
+          "evidence": "客户状态与下一步"
+        }
+      ],
+      "release_gate": "主体与用途不明不能授予自动放行额度",
+      "exception_handling": "账号变更使用原核实渠道确认；拒收后停止营销",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP04",
+      "title": "询盘澄清",
+      "slug": "inquiry",
+      "owner": "销售",
+      "guide": "customer-development.md",
+      "inputs": [
+        "询盘原文",
+        "客户档案"
+      ],
+      "outputs": [
+        "可报价需求",
+        "未决问题清单"
+      ],
+      "source_ids": [
+        "SRC08"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "建立询盘编号并关联客户而非重复创建",
+          "evidence": "询盘及客户关联"
+        },
+        {
+          "sequence": 2,
+          "action": "询问用途、规格版本和必需资料",
+          "evidence": "需求规格表"
+        },
+        {
+          "sequence": 3,
+          "action": "确认数量、分批、目的地和交期",
+          "evidence": "交付需求"
+        },
+        {
+          "sequence": 4,
+          "action": "澄清预算、采购角色和验收方法",
+          "evidence": "决策与接受条件"
+        },
+        {
+          "sequence": 5,
+          "action": "产品及合规确认是否可承接",
+          "evidence": "可行性答复"
+        },
+        {
+          "sequence": 6,
+          "action": "列出未决项，满足条件后转报价",
+          "evidence": "阶段转移记录"
+        }
+      ],
+      "release_gate": "需求范围不清不得给无条件价格和交期承诺",
+      "exception_handling": "非能力范围明确拒绝或转合作方，不虚报能力",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP05",
+      "title": "报价审批",
+      "slug": "quotation",
+      "owner": "销售与财务",
+      "guide": "pricing.md",
+      "inputs": [
+        "确认需求",
+        "供应报价",
+        "物流与费用边界"
+      ],
+      "outputs": [
+        "批准报价版本",
+        "贡献与现金情景"
+      ],
+      "source_ids": [
+        "SRC05",
+        "SRC06",
+        "SRC07"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "统一规格数量币种和贸易术语边界",
+          "evidence": "成本输入版本"
+        },
+        {
+          "sequence": 2,
+          "action": "归集变动固定费用并排除重复计算",
+          "evidence": "成本明细"
+        },
+        {
+          "sequence": 3,
+          "action": "设置比例费用及目标贡献率，校验分母",
+          "evidence": "核算输出"
+        },
+        {
+          "sequence": 4,
+          "action": "计算运费上涨、售价下降和晚收款影响",
+          "evidence": "压力测试"
+        },
+        {
+          "sequence": 5,
+          "action": "复核合规缺口、客户信用及价格例外",
+          "evidence": "审批记录"
+        },
+        {
+          "sequence": 6,
+          "action": "发出受控报价并记录客户接受版本",
+          "evidence": "报价及发送记录"
+        }
+      ],
+      "release_gate": "缺失主要成本或越额度未批时不得发出",
+      "exception_handling": "有效期内外成本变动按条款处理，不能改已接受版本",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP06",
+      "title": "样品确认",
+      "slug": "sample",
+      "owner": "产品与质量",
+      "guide": "sourcing-quality.md",
+      "inputs": [
+        "确认需求",
+        "打样范围及预算"
+      ],
+      "outputs": [
+        "样品批准记录",
+        "技术冻结或返修决定"
+      ],
+      "source_ids": [
+        "SRC09"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "约定样品用途、费用和通过标准",
+          "evidence": "打样任务"
+        },
+        {
+          "sequence": 2,
+          "action": "关联样品编号及图纸BOM版本",
+          "evidence": "样品主记录"
+        },
+        {
+          "sequence": 3,
+          "action": "核实寄送资料和适用合规条件",
+          "evidence": "寄样检查"
+        },
+        {
+          "sequence": 4,
+          "action": "记录测试结果、实测值和图片",
+          "evidence": "样品检验报告"
+        },
+        {
+          "sequence": 5,
+          "action": "取得客户反馈，逐项关闭偏差",
+          "evidence": "反馈与修改清单"
+        },
+        {
+          "sequence": 6,
+          "action": "冻结批准版本和样件保管责任",
+          "evidence": "签样和量产依据"
+        }
+      ],
+      "release_gate": "样品未接受不得假设量产规格获批",
+      "exception_handling": "样品修改重新送审；口头认可需受控确认",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP07",
+      "title": "合同与订单生效",
+      "slug": "contract",
+      "owner": "销售主管",
+      "guide": "contracts-payments.md",
+      "inputs": [
+        "接受的报价",
+        "客户核验",
+        "技术版本"
+      ],
+      "outputs": [
+        "生效订单",
+        "付款及履约条件"
+      ],
+      "source_ids": [
+        "SRC05",
+        "SRC06",
+        "SRC07"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核对签约主体和签署权限",
+          "evidence": "主体与签名核实"
+        },
+        {
+          "sequence": 2,
+          "action": "检查规格数量价款与报价一致",
+          "evidence": "订单差异表"
+        },
+        {
+          "sequence": 3,
+          "action": "明确交付地点、付款、验收和例外条款",
+          "evidence": "合同检查表"
+        },
+        {
+          "sequence": 4,
+          "action": "完成财务、合规及必要法律审查",
+          "evidence": "审查结论"
+        },
+        {
+          "sequence": 5,
+          "action": "确认生效所需款项或授信",
+          "evidence": "到账或额度证据"
+        },
+        {
+          "sequence": 6,
+          "action": "发布不可覆盖的订单版本并通知岗位",
+          "evidence": "订单生效记录"
+        }
+      ],
+      "release_gate": "不得以客户催单替代批准或到账",
+      "exception_handling": "条件变更生成补充协议，重新计算资源和信用",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP08",
+      "title": "供应商与采购下单",
+      "slug": "procurement",
+      "owner": "采购",
+      "guide": "sourcing-quality.md",
+      "inputs": [
+        "生效需求",
+        "供应商资料",
+        "技术与质量标准"
+      ],
+      "outputs": [
+        "采购订单",
+        "供应承诺及风险"
+      ],
+      "source_ids": [
+        "SRC08",
+        "SRC17"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核实工厂、合同方和收款方关系",
+          "evidence": "供应商档案"
+        },
+        {
+          "sequence": 2,
+          "action": "用同一规格向候选方询价",
+          "evidence": "可比报价表"
+        },
+        {
+          "sequence": 3,
+          "action": "比较总成本、质量能力、交期和资金条款",
+          "evidence": "评审记录"
+        },
+        {
+          "sequence": 4,
+          "action": "完成样品及关键能力验证",
+          "evidence": "供应资格结论"
+        },
+        {
+          "sequence": 5,
+          "action": "签发采购订单并冻结技术和验收版本",
+          "evidence": "批准采购订单"
+        },
+        {
+          "sequence": 6,
+          "action": "取得排期和付款承诺，纳入跟单",
+          "evidence": "供应确认"
+        }
+      ],
+      "release_gate": "资格或关键质量未核实不得直接批量采购",
+      "exception_handling": "转包或代料先审批；异常账号暂停付款",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP09",
+      "title": "生产跟单",
+      "slug": "production",
+      "owner": "跟单与供应商",
+      "guide": "sourcing-quality.md",
+      "inputs": [
+        "采购订单",
+        "签样版本",
+        "计划交期"
+      ],
+      "outputs": [
+        "生产里程碑",
+        "异常恢复计划"
+      ],
+      "source_ids": [],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "拆分原料、首件、过程、完工和包装节点",
+          "evidence": "生产计划"
+        },
+        {
+          "sequence": 2,
+          "action": "核对原料和外协到位及版本",
+          "evidence": "齐料证据"
+        },
+        {
+          "sequence": 3,
+          "action": "审核首件和关键工艺，处理偏差",
+          "evidence": "首件批准"
+        },
+        {
+          "sequence": 4,
+          "action": "按频率记录产量良率和剩余工时",
+          "evidence": "进度与质量记录"
+        },
+        {
+          "sequence": 5,
+          "action": "评估延误影响并确定恢复行动",
+          "evidence": "变更及恢复计划"
+        },
+        {
+          "sequence": 6,
+          "action": "完工后发起检验和交接，不自行代替质量放行",
+          "evidence": "完工待检记录"
+        }
+      ],
+      "release_gate": "重大材料或工艺变化未批准不得继续扩量",
+      "exception_handling": "延误及时通知相关岗位，不篡改原承诺日期",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP10",
+      "title": "质量检验与处置",
+      "slug": "quality",
+      "owner": "质量负责人",
+      "guide": "sourcing-quality.md",
+      "inputs": [
+        "检验申请",
+        "批次",
+        "验收标准"
+      ],
+      "outputs": [
+        "检验报告",
+        "放行或隔离结论"
+      ],
+      "source_ids": [
+        "SRC09"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核对批次、数量、版本与测试范围",
+          "evidence": "检验任务"
+        },
+        {
+          "sequence": 2,
+          "action": "按批准抽样和测试方案取样",
+          "evidence": "样本清单"
+        },
+        {
+          "sequence": 3,
+          "action": "记录实测结果、缺陷分级和证据",
+          "evidence": "检验数据"
+        },
+        {
+          "sequence": 4,
+          "action": "判定放行、隔离、返工或退货",
+          "evidence": "质量处置"
+        },
+        {
+          "sequence": 5,
+          "action": "返工后按批准方案复验",
+          "evidence": "复验记录"
+        },
+        {
+          "sequence": 6,
+          "action": "签发结果并同步库存及出运限制",
+          "evidence": "质量状态事件"
+        }
+      ],
+      "release_gate": "法规或安全不合格不可商业让步放行",
+      "exception_handling": "未测试项目标明，不把一次抽样当全量质量证明",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP11",
+      "title": "收货与库存",
+      "slug": "inventory",
+      "owner": "仓库",
+      "guide": "system-implementation.md",
+      "inputs": [
+        "采购及到货通知",
+        "实物",
+        "质量状态"
+      ],
+      "outputs": [
+        "收货批次",
+        "可用或冻结库存"
+      ],
+      "source_ids": [],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核对收货主体、供应订单和货物标识",
+          "evidence": "到货登记"
+        },
+        {
+          "sequence": 2,
+          "action": "清点数量、重量和外观差异",
+          "evidence": "收货差异单"
+        },
+        {
+          "sequence": 3,
+          "action": "建立批次、位置、所有权及状态",
+          "evidence": "库存批次"
+        },
+        {
+          "sequence": 4,
+          "action": "依质量结果转可用或冻结",
+          "evidence": "状态变动证据"
+        },
+        {
+          "sequence": 5,
+          "action": "按订单预留，校验可用数量与并发",
+          "evidence": "预留事务"
+        },
+        {
+          "sequence": 6,
+          "action": "完成盘点及差异审批，保留原记录",
+          "evidence": "库存对账"
+        }
+      ],
+      "release_gate": "实存、预留、冻结不得为负且预留加冻结不超实存",
+      "exception_handling": "短收、超收及无单到货进入异常，不自动确认应付",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP12",
+      "title": "物流询价与订舱",
+      "slug": "booking",
+      "owner": "物流",
+      "guide": "logistics.md",
+      "inputs": [
+        "备货计划",
+        "件重尺",
+        "贸易术语"
+      ],
+      "outputs": [
+        "确认订舱",
+        "截止点及责任"
+      ],
+      "source_ids": [
+        "SRC05",
+        "SRC19",
+        "SRC20"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核实件数尺寸重量及危险属性",
+          "evidence": "物流资料包"
+        },
+        {
+          "sequence": 2,
+          "action": "取得同边界报价与排除费用",
+          "evidence": "运费比较"
+        },
+        {
+          "sequence": 3,
+          "action": "确认线路、承运限制和保险范围",
+          "evidence": "方案批准"
+        },
+        {
+          "sequence": 4,
+          "action": "订舱并确认运输与交付节点",
+          "evidence": "订舱确认"
+        },
+        {
+          "sequence": 5,
+          "action": "倒排截单、VGM、截关和入场时间",
+          "evidence": "节点计划"
+        },
+        {
+          "sequence": 6,
+          "action": "复核资料变更并通知仓库和单证",
+          "evidence": "交接确认"
+        }
+      ],
+      "release_gate": "危险属性或截点未确认不得盲目集货交运",
+      "exception_handling": "运价失效重新批准；甩柜评估客户及资金影响",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP13",
+      "title": "单证与申报",
+      "slug": "customs",
+      "owner": "单证与报关代理",
+      "guide": "customs-compliance.md",
+      "inputs": [
+        "订单",
+        "实物包装",
+        "归类及许可资料"
+      ],
+      "outputs": [
+        "申报回执",
+        "一致单证和放行证据"
+      ],
+      "source_ids": [
+        "SRC04",
+        "SRC15",
+        "SRC16",
+        "SRC24"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "整理合同发票装箱和必要证明",
+          "evidence": "单证目录"
+        },
+        {
+          "sequence": 2,
+          "action": "核对主体、品名、归类、原产地和监管方式",
+          "evidence": "申报依据"
+        },
+        {
+          "sequence": 3,
+          "action": "双人比对数量重量金额和版本",
+          "evidence": "单证一致性检查"
+        },
+        {
+          "sequence": 4,
+          "action": "由授权人员申报并保存回执",
+          "evidence": "申报编号和状态"
+        },
+        {
+          "sequence": 5,
+          "action": "处理补正查验改单并留存依据",
+          "evidence": "异常处置记录"
+        },
+        {
+          "sequence": 6,
+          "action": "核对最终放行/出境状态，移交财务资料",
+          "evidence": "关务交接包"
+        }
+      ],
+      "release_gate": "资料不一致或许可缺失不得凭经验凑数申报",
+      "exception_handling": "回执失败与运输计划联动，不把草稿当放行",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP14",
+      "title": "出运与交付",
+      "slug": "delivery",
+      "owner": "物流与仓库",
+      "guide": "logistics.md",
+      "inputs": [
+        "质量放行",
+        "合规放行",
+        "付款条件",
+        "可出库存"
+      ],
+      "outputs": [
+        "发运事实",
+        "签收与费用记录"
+      ],
+      "source_ids": [
+        "SRC19"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "复核全部放行条件及未决例外",
+          "evidence": "出运检查表"
+        },
+        {
+          "sequence": 2,
+          "action": "拣配并核对批次数量包装",
+          "evidence": "拣货复核"
+        },
+        {
+          "sequence": 3,
+          "action": "记录箱封号、称重、装载和交接",
+          "evidence": "装运证据"
+        },
+        {
+          "sequence": 4,
+          "action": "确认运输单据和跟踪节点",
+          "evidence": "运输记录"
+        },
+        {
+          "sequence": 5,
+          "action": "核对签收、短少破损和拒收",
+          "evidence": "交付反馈"
+        },
+        {
+          "sequence": 6,
+          "action": "归集实际费用并通知财务与售后",
+          "evidence": "交付结算包"
+        }
+      ],
+      "release_gate": "不得出运冻结库存或跳过强制放行",
+      "exception_handling": "POD不自动等于质量接受或收款完成",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP15",
+      "title": "收款与核销",
+      "slug": "receivables",
+      "owner": "财务",
+      "guide": "finance-tax.md",
+      "inputs": [
+        "应收账单",
+        "银行或平台流水"
+      ],
+      "outputs": [
+        "核销记录",
+        "余额与逾期清单"
+      ],
+      "source_ids": [
+        "SRC07"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核对付款方、币种、毛额费用和净到账",
+          "evidence": "收款核实"
+        },
+        {
+          "sequence": 2,
+          "action": "去重外部流水并建立收款编号",
+          "evidence": "唯一收款记录"
+        },
+        {
+          "sequence": 3,
+          "action": "匹配账单和合同付款节点",
+          "evidence": "分配草稿"
+        },
+        {
+          "sequence": 4,
+          "action": "校验不超收款剩余和账单余额",
+          "evidence": "核销校验"
+        },
+        {
+          "sequence": 5,
+          "action": "审批执行并记录汇差与费用",
+          "evidence": "核销事务"
+        },
+        {
+          "sequence": 6,
+          "action": "对账与逾期跟进，冲销走反向记录",
+          "evidence": "对账与催收行动"
+        }
+      ],
+      "release_gate": "未到账截图不能标记可用资金",
+      "exception_handling": "不明款挂账待认领，不强行核销到看起来相似客户",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP16",
+      "title": "退免税资料与申报",
+      "slug": "tax",
+      "owner": "税务负责人",
+      "guide": "finance-tax.md",
+      "inputs": [
+        "主体适用性",
+        "出口及购销证据",
+        "收汇资料"
+      ],
+      "outputs": [
+        "申报回执",
+        "税务状态与留存目录"
+      ],
+      "source_ids": [
+        "SRC14",
+        "SRC25"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "确认现行办法、业务类型及所需备案",
+          "evidence": "适用性记录"
+        },
+        {
+          "sequence": 2,
+          "action": "按业务链关联合同发票关务物流收汇",
+          "evidence": "凭证关联表"
+        },
+        {
+          "sequence": 3,
+          "action": "核对数量金额及特殊调整",
+          "evidence": "申报复核清单"
+        },
+        {
+          "sequence": 4,
+          "action": "通过授权渠道申报并保存回执",
+          "evidence": "提交与受理状态"
+        },
+        {
+          "sequence": 5,
+          "action": "跟踪补正审核和到账，状态分别管理",
+          "evidence": "办理结果"
+        },
+        {
+          "sequence": 6,
+          "action": "按现行要求留存单证并处理退运折让等后续",
+          "evidence": "留存目录与调整记录"
+        }
+      ],
+      "release_gate": "具体税率和资格未核实不得计成确定退税收入",
+      "exception_handling": "退运或红字触发税务复核，不沿用原结果",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP17",
+      "title": "零售与海外仓运营",
+      "slug": "retail",
+      "owner": "渠道运营",
+      "guide": "cross-border-retail.md",
+      "inputs": [
+        "渠道主体",
+        "SKU及准入资料",
+        "仓配和费用规则"
+      ],
+      "outputs": [
+        "订单履约",
+        "库存及平台对账"
+      ],
+      "source_ids": [
+        "SRC08",
+        "SRC10",
+        "SRC16"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "核对账户主体、渠道政策和商品准入",
+          "evidence": "上架检查"
+        },
+        {
+          "sequence": 2,
+          "action": "配置SKU变体库存及成本版本",
+          "evidence": "渠道映射"
+        },
+        {
+          "sequence": 3,
+          "action": "试单验证支付、扣库、发货和通知",
+          "evidence": "端到端试单证据"
+        },
+        {
+          "sequence": 4,
+          "action": "按订单执行并处理取消及缺货",
+          "evidence": "履约状态"
+        },
+        {
+          "sequence": 5,
+          "action": "处理退货质检退款及再售状态",
+          "evidence": "售后链路"
+        },
+        {
+          "sequence": 6,
+          "action": "核对平台扣费冻结与银行到账",
+          "evidence": "结算差异表"
+        }
+      ],
+      "release_gate": "平台准许上架不代表产品准入已完成",
+      "exception_handling": "超卖、重复回调和退货不可售分开处理",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    },
+    {
+      "id": "SOP18",
+      "title": "异常售后与改善",
+      "slug": "incident",
+      "owner": "业务负责人及质量财务",
+      "guide": "risk-aftersales.md",
+      "inputs": [
+        "投诉或预警",
+        "关联订单与批次"
+      ],
+      "outputs": [
+        "处置与赔付记录",
+        "验证后的纠正措施"
+      ],
+      "source_ids": [
+        "SRC08",
+        "SRC18"
+      ],
+      "steps": [
+        {
+          "sequence": 1,
+          "action": "登记事实及影响对象，不提前定责",
+          "evidence": "事件记录"
+        },
+        {
+          "sequence": 2,
+          "action": "评估安全合规和资金风险并临时遏制",
+          "evidence": "隔离暂停措施"
+        },
+        {
+          "sequence": 3,
+          "action": "保全必要证据并通知相关负责人",
+          "evidence": "证据目录"
+        },
+        {
+          "sequence": 4,
+          "action": "按合同及适用规则审批处理方案",
+          "evidence": "处理批准"
+        },
+        {
+          "sequence": 5,
+          "action": "执行退款补货维修或合规召回并对账",
+          "evidence": "处置结果"
+        },
+        {
+          "sequence": 6,
+          "action": "验证根因纠正与客户闭环后关闭",
+          "evidence": "效果验证和复盘"
+        }
+      ],
+      "release_gate": "重大安全或合规事件未经专业处置不可简单结案",
+      "exception_handling": "未解决金额和影响范围留在待办，禁止删投诉提高指标",
+      "status": "designed_not_executed",
+      "actual_result": null,
+      "review_rule": "责任人配置时限；任何重大变更、例外或资料过期触发复核"
+    }
+  ]
+}

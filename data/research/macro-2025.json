@@ -1,0 +1,133 @@
+{
+  "version": "0.2.0",
+  "observed_date": "2026-11-30",
+  "note": "精选已发布2025年完整年度统计，不声称为2026年最新月度数据；单位和口径必须随数值保留。",
+  "china": {
+    "source_id": "SRC01",
+    "year": 2025,
+    "currency": "CNY",
+    "unit": "亿元",
+    "aggregate": [
+      {
+        "metric": "货物进出口",
+        "value": "454685",
+        "yoy_pct": "3.8"
+      },
+      {
+        "metric": "货物出口",
+        "value": "269890",
+        "yoy_pct": "6.1"
+      },
+      {
+        "metric": "货物进口",
+        "value": "184795",
+        "yoy_pct": "0.5"
+      },
+      {
+        "metric": "机电产品出口",
+        "value": "164683",
+        "yoy_pct": "8.9"
+      },
+      {
+        "metric": "高新技术产品出口",
+        "value": "67806",
+        "yoy_pct": "8.0"
+      }
+    ],
+    "selected_exports": [
+      {
+        "product": "纺织纱线、织物及其制品",
+        "value": "10205",
+        "yoy_pct": "1.0"
+      },
+      {
+        "product": "服装及衣着附件",
+        "value": "10822",
+        "yoy_pct": "-4.4"
+      },
+      {
+        "product": "鞋靴",
+        "value": "2975",
+        "yoy_pct": "-10.8"
+      },
+      {
+        "product": "家具及其零件",
+        "value": "4559",
+        "yoy_pct": "-5.6"
+      },
+      {
+        "product": "玩具",
+        "value": "2493",
+        "yoy_pct": "-12.1"
+      },
+      {
+        "product": "塑料制品",
+        "value": "7487",
+        "yoy_pct": "-0.8"
+      },
+      {
+        "product": "集成电路",
+        "value": "14442",
+        "yoy_pct": "27.4"
+      },
+      {
+        "product": "汽车包括底盘",
+        "value": "10183",
+        "yoy_pct": "22.0"
+      }
+    ],
+    "selected_partners": [
+      {
+        "partner": "东盟",
+        "exports": "47596",
+        "export_yoy_pct": "14.0"
+      },
+      {
+        "partner": "欧盟",
+        "exports": "40071",
+        "export_yoy_pct": "9.0"
+      },
+      {
+        "partner": "美国",
+        "exports": "30067",
+        "export_yoy_pct": "-19.5"
+      },
+      {
+        "partner": "日本",
+        "exports": "11261",
+        "export_yoy_pct": "4.1"
+      },
+      {
+        "partner": "印度",
+        "exports": "9723",
+        "export_yoy_pct": "13.4"
+      },
+      {
+        "partner": "巴西",
+        "exports": "5123",
+        "export_yoy_pct": "-0.1"
+      }
+    ],
+    "limitations": [
+      "仅选部分商品及伙伴，不能加总为全部贸易",
+      "机电、高新技术与细分商品并非互斥，禁止交叉加总",
+      "人民币计价增长不可与美元计价增长直接对比",
+      "出口总额不是某家企业可获得的订单或利润"
+    ]
+  },
+  "world": {
+    "source_id": "SRC02",
+    "year": 2025,
+    "basis": "balance_of_payments_goods_and_commercial_services",
+    "currency": "USD",
+    "unit": "trillion",
+    "value": "34.89",
+    "yoy_pct": "8.0",
+    "services_share_pct": "27.5"
+  },
+  "data_gaps": [
+    "未获得用户实际SKU、市场、供应商报价、成交单价和订单成本",
+    "未建立全世界HS6实时关税、退税率或制裁名单数据库",
+    "Comtrade接口限制和下载完整性另见采集快照，不用假数据补齐"
+  ]
+}

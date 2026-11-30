@@ -2,6 +2,10 @@
 
 根据你的职责选择路线，不必从头阅读全部文件。
 
+## 需要数据 方法和具体操作
+
+先读[0.2版经营手册](docs/12-playbooks/index.md)，再查看[真实统计与数据缺口](docs/12-playbooks/market-data.md)、[岗位SOP](docs/12-playbooks/sops/index.md)和[空白工作表](templates/operations/README.md)。来源事实、管理设计、虚构算例与待核实信息分开记录；未有实证时不填写“已执行通过”。
+
 ## 经营负责人
 
 先读[业务范围](docs/01-overview/scope.md)、[订单到回款流程](docs/02-business/workflows.md)、[成本和汇率模块](docs/03-product/M14-cost-profit-fx.md)和[实施阶段](docs/10-delivery/roadmap.md)。需要确定经营主体、产品类型、目标市场、团队规模、资金审批规则及系统边界。

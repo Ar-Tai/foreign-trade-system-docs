@@ -11,4 +11,5 @@
 - [变更申请](change-request.md)
 - [验收记录](uat-record.md)
 - [故障复盘](incident-review.md)
+- [12份经营工作表](operations/README.md) 配套详细流程与证据字段
 - [GitHub Actions 参考模板](docs-check.github-actions.yml) 仅供后续授权启用 当前不会自动执行

@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "data_kind": "fictional_management_example",
+  "currency": "USD",
+  "quantity": "1000",
+  "unit_variable_cost": "7.60",
+  "fixed_cost": "800.00",
+  "logistics_cost": "1200.00",
+  "sales_fee_rate": "0.03",
+  "target_contribution_rate": "0.20",
+  "expected": {
+    "base_cost": "9600.00",
+    "unit_price": "12.47",
+    "revenue": "12470.00",
+    "sales_fee": "374.10",
+    "contribution": "2495.90"
+  },
+  "stress": {
+    "name": "fictional_logistics_increase_same_selling_price",
+    "logistics_cost": "1800.00",
+    "expected_contribution": "1895.90"
+  },
+  "not_included": [
+    "actual tax determination",
+    "actual market quotes",
+    "company overhead",
+    "actual foreign exchange rates"
+  ]
+}

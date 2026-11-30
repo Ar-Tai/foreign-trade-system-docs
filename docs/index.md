@@ -2,6 +2,17 @@
 
 按业务 设计 数据 接口 安全 运维及验收分层维护。
 
+## 0.2版经营与研究入口
+
+- [经营数据与执行手册总览](12-playbooks/index.md)
+- [已核对贸易统计与缺口](12-playbooks/market-data.md)
+- [25个研究来源及核对限制](11-references/research-register.md)
+- [18份岗位SOP与108个步骤](12-playbooks/sops/index.md)
+- [12份可填写经营工作表](../templates/operations/README.md)
+- [0.2版研究与经营文档校验记录](09-testing/research-verification-20261130.md)
+
+## 原有业务与系统设计
+
 - [术语与口径](01-overview/glossary.md)
 - [业务范围与产品边界](01-overview/scope.md)
 - [业务不变量与计算规则](02-business/rules.md)
