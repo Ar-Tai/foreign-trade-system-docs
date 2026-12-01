@@ -1,0 +1,30 @@
+{
+  "version": "1",
+  "data_kind": "fictional",
+  "currency": "USD",
+  "quantity": "1000",
+  "unit_variable_cost": "7.60",
+  "fixed_cost": "800",
+  "logistics_cost": "1200",
+  "sales_fee_rate": "0.03",
+  "target_contribution_rate": "0.20",
+  "scenarios": [
+    {
+      "id": "freight_plus_30pct",
+      "logistics_cost": "1560"
+    },
+    {
+      "id": "supplier_plus_10pct",
+      "unit_variable_cost": "8.36"
+    },
+    {
+      "id": "discount_to_12",
+      "selling_unit_price": "12.00"
+    },
+    {
+      "id": "reprice_to_13",
+      "logistics_cost": "1560",
+      "selling_unit_price": "13.00"
+    }
+  ]
+}

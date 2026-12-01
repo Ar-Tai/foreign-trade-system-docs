@@ -3,12 +3,15 @@ from __future__ import annotations
 import hashlib
 import json
 from datetime import date
-from decimal import Decimal, ROUND_CEILING, ROUND_HALF_UP
+from decimal import Decimal, InvalidOperation, ROUND_CEILING, ROUND_HALF_UP, localcontext
 from pathlib import Path
 from urllib.parse import urlsplit
 
 def number(value):
-    result=Decimal(str(value))
+    try:
+        result=Decimal(str(value))
+    except (InvalidOperation,ValueError,TypeError):
+        raise ValueError('Invalid decimal number') from None
     if not result.is_finite(): raise ValueError('Non-finite number')
     return result
 
@@ -31,13 +34,22 @@ def quote(quantity,unit_cost,fixed,logistics,fee_rate,target_rate):
     q,u,f,l,fee,target=map(number,(quantity,unit_cost,fixed,logistics,fee_rate,target_rate))
     if q<=0 or min(u,f,l,fee,target)<0 or fee+target>=1:
         raise ValueError('Invalid quantity, cost or rate')
-    base=q*u+f+l
-    price=(base/(1-fee-target)/q).quantize(Decimal('0.01'),rounding=ROUND_CEILING)
-    revenue=money(q*price)
-    expense=money(revenue*fee)
-    contribution=money(revenue-base-expense)
-    return dict(base_cost=money(base),unit_price=price,revenue=revenue,
-        sales_fee=expense,contribution=contribution)
+    with localcontext() as context:
+        context.prec=50
+        base=money(q*u+f+l)
+        price=(base/(1-fee-target)/q).quantize(Decimal('0.01'),rounding=ROUND_CEILING)
+        revenue=money(q*price)
+        expense=money(revenue*fee)
+        contribution=money(revenue-base-expense)
+        # Actual rounded fees can push a theoretical minimum below the target.
+        if revenue>0 and contribution<revenue*target:
+            safe_revenue=(base+Decimal('0.005'))/(1-fee-target)+Decimal('0.005')
+            price=(safe_revenue/q).quantize(Decimal('0.01'),rounding=ROUND_CEILING)
+            revenue=money(q*price)
+            expense=money(revenue*fee)
+            contribution=money(revenue-base-expense)
+        return dict(base_cost=base,unit_price=price,revenue=revenue,
+            sales_fee=expense,contribution=contribution)
 
 def weighted_score(scores,weights,blocking_reasons=()):
     if blocking_reasons:return {'status':'blocked','score':None}

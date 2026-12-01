@@ -2,6 +2,10 @@
 
 根据你的职责选择路线，不必从头阅读全部文件。
 
+## 想直接试用工具
+
+先读[离线报价与出运核查手册](docs/13-tools/offline-operations.md)。复制虚构输入，运行报价或出运预检，查看阻断原因，再按人工流程补证。工具不联网、不执行真实交易；真实输入和报告不要提交到公开仓库。
+
 ## 需要数据 方法和具体操作
 
 先读[0.2版经营手册](docs/12-playbooks/index.md)，再查看[真实统计与数据缺口](docs/12-playbooks/market-data.md)、[岗位SOP](docs/12-playbooks/sops/index.md)和[空白工作表](templates/operations/README.md)。来源事实、管理设计、虚构算例与待核实信息分开记录；未有实证时不填写“已执行通过”。

@@ -117,16 +117,15 @@ def validate_all(root=ROOT):
     from jsonschema import Draft202012Validator, FormatChecker
     from openapi_spec_validator import validate
     from scripts.build_reference import generate
+    from scripts.release_policy import check_content, safe_relative, linked
     allfiles=files(root)
     assert all(p.stat().st_size < 10*1024*1024 for p in allfiles), 'unexpected large repository file'
-    badnames={'.env','secrets.json','ACCESS.txt'}
-    secret=re.compile(r'(?:gh[pousr]_[A-Za-z0-9]{30,}|AKIA[A-Z0-9]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
     for p in allfiles:
-        assert p.name not in badnames, f'private filename: {p.name}'
-        if p.suffix in {'.md','.json','.py','.yml','.txt'}:
-            s=p.read_text(encoding='utf-8')
-            assert not secret.search(s), f'possible credential: {p.relative_to(root)}'
-            assert not re.search(r'[A-Za-z]:[\\/]Users[\\/]',s), f'local personal path: {p.relative_to(root)}'
+        candidate=root
+        for part in p.relative_to(root).parts:
+            candidate=candidate/part
+            assert not linked(candidate), 'linked repository file'
+        check_content(p.relative_to(root).as_posix(),p.read_bytes())
         if p.suffix=='.json':json.loads(p.read_text(encoding='utf-8'))
         if p.suffix in {'.yml','.yaml'}:yaml.load(p.read_text(encoding='utf-8'),Loader=yaml.BaseLoader)
     for name,text in generate(root).items():
@@ -182,12 +181,32 @@ def validate_all(root=ROOT):
             assert not re.search(r'[A-Za-z]:[\\/]Users[\\/]',text)
     manifest=root/'MANIFEST.sha256'
     if manifest.exists():
+        seen=set()
         for line in manifest.read_text(encoding='utf-8').splitlines():
             digest,path=line.split('  ',1)
-            assert hashlib.sha256((root/path).read_bytes()).hexdigest()==digest, f'manifest mismatch: {path}'
+            relative=safe_relative(path)
+            assert re.fullmatch(r'[a-f0-9]{64}',digest) and path not in seen, 'invalid manifest entry'
+            seen.add(path)
+            candidate=root
+            for part in relative.parts:
+                candidate=candidate/part
+                assert not linked(candidate), 'linked manifest entry'
+            assert hashlib.sha256(candidate.read_bytes()).hexdigest()==digest, f'manifest mismatch: {path}'
+        assert seen=={p.relative_to(root).as_posix() for p in allfiles if p!=manifest}, 'incomplete manifest'
     result = {'status':'passed','scope':'documentation_only_not_application_acceptance','files_checked':len(allfiles),'markdown_files':sum(p.suffix=='.md' for p in allfiles),'internal_links_checked':link_count,'catalog':counts,'modules':18,'requirements':trace_count,'business_acceptance_tests':{'count':trace_count,'status':'designed_not_executed'},'openapi_operations':len(operations),'json_schemas':len(schemas),'api_request_examples_validated':len(examples),'state_machines':len(machines),'demo_arithmetic':demo_result,'github_remote_ci':'not_checked_by_local_validator' if workflow_enabled else 'not_enabled_reference_only','external_services':'not_connected','secret_scan':'limited_patterns_not_a_guarantee'}
     from scripts.research_tools import validate_research
     result['research'] = validate_research(root)
+    from datetime import date
+    from scripts.operations import quote_report, shipment_report
+    sample_quote=quote_report(json.loads((root/'examples/quote-input.json').read_text(encoding='utf-8')))
+    sample_ready=shipment_report(json.loads((root/'examples/shipment-check.json').read_text(encoding='utf-8')),date(2026,11,30))
+    sample_blocked=shipment_report(json.loads((root/'examples/shipment-blocked.json').read_text(encoding='utf-8')),date(2026,12,1))
+    assert sample_quote['base']['unit_price']=='12.47', 'offline quote sample changed'
+    assert sample_ready['status']=='ready_for_human_review' and sample_blocked['status']=='blocked'
+    result['scope']='documentation_and_offline_tools_not_application_acceptance'
+    result['offline_tools']={'fictional_samples_validated':3,'quote_unit_price_usd':'12.47',
+        'shipment_success':'ready_for_human_review','shipment_negative_case':'blocked',
+        'real_transactions_executed':0}
     return result
 
 def main():

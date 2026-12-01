@@ -2,6 +2,12 @@
 
 按业务 设计 数据 接口 安全 运维及验收分层维护。
 
+## 0.3版离线工具入口
+
+- [离线报价、压力情景与出运前核查](13-tools/offline-operations.md)
+- [0.3版工具与发布保护校验记录](09-testing/tools-verification-20261130.md)
+- [打包范围、校验清单与发布方法](10-delivery/github.md)
+
 ## 0.2版经营与研究入口
 
 - [经营数据与执行手册总览](12-playbooks/index.md)
